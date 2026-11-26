@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: churnguard-ai
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_FLASK_API_BASE_URL
+        value: https://wild-crabs-cheer.loca.lt
