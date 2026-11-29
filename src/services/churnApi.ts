@@ -13,7 +13,7 @@ const rawEnvBaseUrl = (
   .replace(/\/+$/, '');
 
 export const FLASK_API_BASE_URL =
-  rawEnvBaseUrl || 'https://wild-crabs-cheer.loca.lt';
+  rawEnvBaseUrl || 'https://churnguard-ai-backend-fr4a.onrender.com';
 export const FLASK_PREDICT_ENDPOINT = `${FLASK_API_BASE_URL}/predict`;
 
 export function buildFlaskPayload(
